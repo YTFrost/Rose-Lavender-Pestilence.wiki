@@ -1,15 +1,32 @@
 ## Idea
-The health of each patient is strictly tied to the Four Humors: Phlegm, Blood, Gall and Melancholy. In-game they are represented by floating-point value, which when all four are summed up equate to 100.0. In a perfectly healthy patient, all 4 humors equal 25.0.
+Every patient stores a few values that determine their state:
+- **Life:** Integer 0-100. Determines the life left in the patient. If reaches 0, the patient dies. Plainly visible to the player.
+
+Qualities, displayed as text:
+- **Temperature:** Integer -100 - 100. Affected by environment and player treatments. Displayed as: Freezing, Cold, Chilly, Normal, Warm, Hot, Cooking.
+- **Moisture:** Integer -100 - 100. Affected by environment and player treatments. Displayed as: Parched, Dehydrated, Thirsty, Normal, Damp, Sweating, Soaked.
+
+Humors, invisible to the player:
+- **Blood:** Integer 0-100. Connected to high Temperature and high Moisture.
+- **Phlegm:** Integer 0-100. Connected to low Temperature and high Moisture.
+- **Gall:** Integer 0-100. Connected to high Temperature and low Moisture.
+- **Melancholy:** Integer 0-100. Connected to low Temperature and low Moisture.
+
+Values are updated every 10 seconds.
+1. First, Qualities are modified by various effects. The changes will most likely be in the ballpark of +4 or -2.
+
 ## Diagnosis
 The first thing a player should do when presented with a patient is diagnosis. The diagnostic process differs from the modern one though, because instead of identifying the illness, what's gauged instead is the balance of Humors, as well as their state. Any humor, at any time can be:
 1. In overabundance
-2. In scarcity
 3. Corrupted or ill in some way
 
 Each option of each humor will manifest differently and must be identified and treated by the player. An imbalance of one humor can be fixed easily by adjusting only it, but if that proves impossible through some means, will necessitate managing the remaining three Humors at larger cost. An imbalance of two Humors is the worse condition, because it requires treating multiple Humors.
 ## Symptoms
-| Humor | Overabundance | Scarcity |
-|-------|---------------|----------|
-| Blood | 
+| Humor | Overabundance |
+|-------|---------------|
+| Blood | Red/Flushed skin, warm skin, heavy heartbeat, nosebleeds, head pressure, restlessness |
+| Phlegm | Pale skin, excess mucus, lethargy, slow/weak pulse, dull headaches, poor digestion, apathy, sluggishness, excessive sleeping |
+| Gall | Yellowish skin/eyes, dry mouth, intense thirst, burning/itching, vomiting, sudden fevers, insomnia, aggression |
+| Melancholy | Cold extremities, constipation, loss of appetite, weight loss, dry skin, irregular pulse, sadness, fear, obsession, withdrawal, religious/death fixation |
 ## Treatment
 A variety of treatments will be at the player's disposal, being unlocked as the game progresses. 
