@@ -1,5 +1,5 @@
 ## Idea
-The health of each patient is strictly tied to the Four Humors: Phlegm, Sanguine, Choleric and . In-game they are represented by floating-point value, which when all four are summed up equate to 100.0. In a perfectly healthy patient, all 4 humors equal 25.0.
+The health of each patient is strictly tied to the Four Humors: Phlegm, Blood, Gall and Melancholy. In-game they are represented by floating-point value, which when all four are summed up equate to 100.0. In a perfectly healthy patient, all 4 humors equal 25.0.
 ## Diagnosis
 The first thing a player should do when presented with a patient is diagnosis. The diagnostic process differs from the modern one though, because instead of identifying the illness, what's gauged instead is the balance of Humors, as well as their state. Any humor, at any time can be:
 1. In overabundance
@@ -10,6 +10,6 @@ Each option of each humor will manifest differently and must be identified and t
 ## Symptoms
 | Humor | Overabundance | Scarcity |
 |-------|---------------|----------|
-| Blood
+| Blood | 
 ## Treatment
 A variety of treatments will be at the player's disposal, being unlocked as the game progresses. 
