@@ -39,7 +39,7 @@ The level of a humor falls into one of five categories, depending on its level i
 ## Symptoms
 | Humor | Deficiency | Mild deficiency | Mild excess | Excess |
 |--|--|--|--|--|
-| Blood |  |Flushed cheeks
+| Blood |  | | Flushed cheeks
 
 ## Treatment
 A variety of treatments will be at the player's disposal, being unlocked as the game progresses. 
