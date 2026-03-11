@@ -27,6 +27,7 @@ Each option of each humor will manifest differently and must be identified and t
 
 The level of a humor falls into one of five categories, depending on its level in the patient's body:
 
+
 | Range | Description |
 |-------|-------------|
 | 0-18 | Deficiency |
@@ -36,11 +37,9 @@ The level of a humor falls into one of five categories, depending on its level i
 | 32-100 | Excess |
 
 ## Symptoms
-| Humor | Overabundance |
-|-------|---------------|
-| Blood | Red/Flushed skin, warm skin, heavy heartbeat, nosebleeds, head pressure, restlessness |
-| Phlegm | Pale skin, excess mucus, lethargy, slow/weak pulse, dull headaches, poor digestion, apathy, sluggishness, excessive sleeping |
-| Gall | Yellowish skin/eyes, dry mouth, intense thirst, burning/itching, vomiting, sudden fevers, insomnia, aggression |
-| Melancholy | Cold extremities, constipation, loss of appetite, weight loss, dry skin, irregular pulse, sadness, fear, obsession, withdrawal, religious/death fixation |
+| Humor | Deficiency | Mild deficiency | Mild excess | Excess |
+|--|--|--|--|--|
+| Blood | Flushed cheeks
+
 ## Treatment
 A variety of treatments will be at the player's disposal, being unlocked as the game progresses. 
