@@ -31,11 +31,11 @@ The level of a humor falls into one of five categories, depending on its level i
 
 | Range | Description | Severity |
 |-------|-------------|----------|
-| 0-18 | Deficiency | +2 |
-| 18-22 | Mild deficiency | +1 |
+| 0-18 | Deficiency | +1 |
+| 18-22 | Mild deficiency | - |
 | 22-28 | Normal | - |
 | 28-32 | Mild excess | +1 |
-| 32-100 | Excess | +2 |
+| 32-100 | Excess | +1 |
 
 ## Afflictions
 Depending on the patient's Severity, a number of symptoms are chosen that match the state of the humors:
