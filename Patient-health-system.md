@@ -37,10 +37,10 @@ The level of a humor falls into one of five categories, depending on its level i
 
 | Humor | Deficiency | Excess |
 |--|--|--|
-| Blood | | [Flushed Cheeks](https://github.com/YTFrost/Rose-Lavender-Pestilence/wiki/Afflictions#flushed-cheeks) |
-| Phlegm | | |
-| Gall | | |
-| Melancholy | | |
+| Blood | Pale Skin | Flushed Cheeks, Nosebleeds |
+| Phlegm | Dry Cough | Sleepiness, Poor Digestion |
+| Gall | Low Motivation | Dry Mouth, Intense Thirst |
+| Melancholy | Recklessness | Brooding, Reduced Apetite |
 
 ## Treatment
 A variety of treatments will be at the player's disposal, being unlocked as the game progresses. 
