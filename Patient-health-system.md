@@ -37,7 +37,7 @@ The level of a humor falls into one of five categories, depending on its level i
 
 | Humor | Deficiency | Excess |
 |--|--|--|
-| Blood | | Flushed cheeks |
+| Blood | | [Flushed Cheeks](https://github.com/YTFrost/Rose-Lavender-Pestilence/wiki/Afflictions#flushed-cheeks) |
 | Phlegm | | |
 | Gall | | |
 | Melancholy | | |
