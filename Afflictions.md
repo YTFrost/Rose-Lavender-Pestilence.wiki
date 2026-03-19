@@ -1,8 +1,59 @@
 ## Flushed cheeks
-**Description:** The patient's face is red, as if they are constantly ashamed or flustered.
+**Description:** Patient's face is red, as if they are constantly ashamed or flustered.
 
 **Effects:** None
-## Headache
-**Description:** The patient complains of a pulsing pain coming from inside the skull.
 
-**Effects:** -1 Vitality every 10s
+## Nosebleeds
+**Description:** Occasionally, blood pours out of the patient's nose in varying volume.
+
+**Effects:** None
+
+## Pale Skin
+**Description:** Patient's skin is white and anemic, seen particularly on the face and hands.
+
+**Effects:** None
+
+## Poor Digestion
+**Description:** Patient complains about stomach aches and unpleasant rumbling after dining.
+
+**Effects:** None
+
+## Sleepiness
+**Description:** Patient is visibly drowsy and sleepy, despite a sufficient resting.
+
+**Effects:** None
+
+## Dry Cough
+**Description:** Patient has a sickly, dry cough.
+
+**Effects:** None
+
+## Intense Thirst
+**Description:** Patient craves water and feels very dry, despite drinking a sufficient amount.
+
+**Effects:** None
+
+## Dry Mouth
+**Description:** Patient complains of an unpleasantly dry mouth.
+
+**Effects:** None
+
+## Low Motivation
+**Description:** Patient is idle and unmotivated to act.
+
+**Effects:** None
+
+## Reduced Appetite
+**Description:** Patient eats insufficiently, if anything at all.
+
+**Effects:** None
+
+## Brooding
+**Description:** Patient is visibly upset and ponders endlessly about various problems.
+
+**Effects:** None
+
+## Recklessness
+**Description:** Patient acts recklessly and without forethought, causing danger to themselves and those around.
+
+*Effects:** None
