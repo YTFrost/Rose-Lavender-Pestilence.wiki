@@ -37,7 +37,7 @@ The level of a humor falls into one of five categories, depending on its level i
 
 | Humor | Deficiency | Excess |
 |--|--|--|
-| Blood | Pale Skin | Flushed Cheeks, Nosebleeds |
+| Blood | Pale Skin | Flushed Cheeks, Nosebleeds, Head pressure, Restlessness, Heavy Heartbeat, Dizziness |
 | Phlegm | Dry Cough | Sleepiness, Poor Digestion |
 | Gall | Low Motivation | Dry Mouth, Intense Thirst |
 | Melancholy | Recklessness | Brooding, Reduced Apetite |
