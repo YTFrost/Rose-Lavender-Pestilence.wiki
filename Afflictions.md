@@ -57,3 +57,30 @@
 **Description:** Patient acts recklessly and without forethought, causing danger to themselves and those around.
 
 *Effects:** None
+
+## Head Pressure
+**Description:** Patient reports strong pressure inside their head. Movement, bending over and turning causes noticeable pain.
+
+**Effects:**
+- -2 Health
+- +3 Temperature
+- +1 Moisture
+
+## Restlessness
+**Description:** Patient is restless and reports difficulty sleeping, despite being tired.
+
+**Effects:**
+- -1 Health
+- +2 Temperature
+- +2 Moisture
+
+## Heavy Heartbeat
+**Description:** Patient's heartbeat is loud, strong and quick.
+
+**Effects:**
+- +3 Temperature
+- +3 Moisture
+
+## Dizziness
+**Description:** Patient reports a sensation of their surroundings moving, particularly when moving their head.
+- -3 Health
