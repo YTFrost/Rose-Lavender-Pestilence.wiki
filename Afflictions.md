@@ -83,4 +83,36 @@
 
 ## Dizziness
 **Description:** Patient reports a sensation of their surroundings moving, particularly when moving their head.
+
+**Effects:**
 - -3 Health
+
+## Fatigue
+**Description:** Patient is weak and fatigued, despite plenty of rest.
+
+**Effects:**
+- -1 Lofe
+
+## Weak Pulse
+**Description:** Patient's pulse is faint, barely noticeable.
+
+**Effects:**
+- -1 Life
+
+## Fainting
+**Description:** Patient keeps slipping into unconsciousness.
+
+**Effects:**
+- -1 Life
+
+## Cold Skin
+**Description:** Patient's skin is cold to the touch, as if dead.
+
+**Effects:**
+- -1 Life
+
+## Shortness of Breath
+**Description:** Patient's breath is shallow and weak.
+
+**Effects:**
+- -1 Life
