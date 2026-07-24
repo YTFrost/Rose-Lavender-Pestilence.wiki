@@ -90,29 +90,79 @@
 ## Fatigue
 **Description:** Patient is weak and fatigued, despite plenty of rest.
 
-**Effects:**
-- -1 Lofe
+**Effects:** None
 
 ## Weak Pulse
 **Description:** Patient's pulse is faint, barely noticeable.
 
-**Effects:**
-- -1 Life
+**Effects:** None
 
 ## Fainting
 **Description:** Patient keeps slipping into unconsciousness.
 
-**Effects:**
-- -1 Life
+**Effects:** None
 
 ## Cold Skin
 **Description:** Patient's skin is cold to the touch, as if dead.
 
-**Effects:**
-- -1 Life
+**Effects:** None
 
 ## Shortness of Breath
 **Description:** Patient's breath is shallow and weak.
 
-**Effects:**
-- -1 Life
+**Effects:** None
+
+## Difficulty Swallowing
+**Description:** Patient reports difficulty swallowing his meals and water.
+
+**Effects:** None
+
+## Cracked Lips
+**Description:** Patient's lips are dry and cracked.
+
+**Effects:** None
+
+## Sluggishness
+**Description:** Patient's movements are slow, almost geriatric.
+
+**Effects:** None
+
+## Vomiting
+**Description:** Patient suffers from bouts of vomiting.
+
+**Effects:** None
+
+## Confusion
+**Description:** Patient's mind is foggy, and their thoughts are incoherent.
+
+**Effects:** None
+
+## Coldness
+**Description:** Patient shivers and complains of being cold, even in normal temperature.
+
+**Effects:** None
+
+## Mental Dullness
+**Description:** Patient shows difficulty focusing and voicing complex ideas.
+
+**Effects:** None
+
+## Resignation
+**Description:** Patient is resigned and reluctant to take action.
+
+**Effects:** None
+
+## Indecisiveness
+**Description:** Patient shows great difficulty taking decisions.
+
+**Effects:** None
+
+## Irritability
+**Description:** Patient is irritable, loses their temper easily.
+
+**Effects:** None
+
+## Insomnia
+**Description:** Patient complains of being unable to fall asleep.
+
+**Effects:** None
