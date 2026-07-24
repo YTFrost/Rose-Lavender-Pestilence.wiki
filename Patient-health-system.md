@@ -38,7 +38,7 @@ The level of a humor falls into one of five categories, depending on its level i
 | Humor | Deficiency | Excess |
 |--|--|--|
 | Blood | Pale Skin, Fatigue, Weak Pulse, Fainting, Cold Skin, Shortness of Breath | Flushed Cheeks, Nosebleeds, Head pressure, Restlessness, Heavy Heartbeat, Dizziness |
-| Phlegm | Dry Cough, Dry Throat, Irritated Lungs, Difficulty Swallowing, Cracked Lips | Sleepiness, Poor Digestion, Sluggishness, Poor Digestion, Confusion |
+| Phlegm | Dry Cough, Dry Throat, Irritated Lungs, Difficulty Swallowing, Cracked Lips | Sleepiness, Poor Digestion, Sluggishness, Vomiting, Confusion |
 | Gall | Low Motivation, Coldness, Mental Dullness, Resignation, Indecisiveness | Dry Mouth, Intense Thirst, Irritability, Insomnia, Anger |
 | Melancholy | Recklessness, Impulsiveness, Excessive Laughter, Mania | Brooding, Reduced Apetite, Sadness, Paranoia, Religious Obsession, Fear of Death |
 
