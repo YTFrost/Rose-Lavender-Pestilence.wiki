@@ -38,9 +38,9 @@ The level of a humor falls into one of five categories, depending on its level i
 | Humor | Deficiency | Excess |
 |--|--|--|
 | Blood | Pale Skin, Fatigue, Weak Pulse, Fainting, Cold Skin, Shortness of Breath | Flushed Cheeks, Nosebleeds, Head pressure, Restlessness, Heavy Heartbeat, Dizziness |
-| Phlegm | Dry Cough | Sleepiness, Poor Digestion |
-| Gall | Low Motivation | Dry Mouth, Intense Thirst |
-| Melancholy | Recklessness | Brooding, Reduced Apetite |
+| Phlegm | Dry Cough, Dry Throat, Irritated Lungs, Difficulty Swallowing, Cracked Lips | Sleepiness, Poor Digestion, Sluggishness, Poor Digestion, Confusion |
+| Gall | Low Motivation, Coldness, Mental Dullness | Dry Mouth, Intense Thirst, Irritability |
+| Melancholy | Recklessness, Impulsiveness, Excessive Laughter, Mania | Brooding, Reduced Apetite, Sadness, Paranoia |
 
 ## Treatment
 A variety of treatments will be at the player's disposal, being unlocked as the game progresses. 
