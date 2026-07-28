@@ -166,3 +166,43 @@
 **Description:** Patient complains of being unable to fall asleep.
 
 **Effects:** None
+
+## Anger
+**Description:** The Patient is constantly angry about everything.
+
+**Effects:** None
+
+## Impulsiveness
+**Description:** Patient acts impulsively, without forethought.
+
+**Effects:** None
+
+## Excessive Laughter
+**Description:** Patient is laughing and giggling, seemingly without reason.
+
+**Effects:** None
+
+## Mania
+**Description:** Patient is overly lively and unnaturally agitated.
+
+**Effects:** None
+
+## Sadness
+**Description:** Patient is often in bad mood.
+
+**Effects:** None
+
+## Paranoia
+**Description:** Patient is particularly scared of insignificant possibilities.
+
+**Effects:** None
+
+## Religious Obsession
+**Description:** Patient is extremely preoccupied with religious matters.
+
+**Effects:** None
+
+## Fear of Death
+**Description:** Patient is very afraid about their own death.
+
+**Effects:** None
