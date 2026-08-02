@@ -12,10 +12,11 @@ Humors, invisible to the player:
 - **Gall:** Float 0-100. Connected to high Temperature and low Moisture.
 - **Melancholy:** Float 0-100. Connected to low Temperature and low Moisture.
 
-Values are updated every 10 seconds.
-1. First, Qualities are modified by various effects. The changes will most likely be in the ballpark of +4 or -2.
-2. Second, Humors are affected by the Qualities. For example, Humors related to high Temperature get changed by (Temperature/100) * maxSwing.
-3. Lastly, Qualities are affected by the patient's body fighting back. This is represented by multiplying all Qualities by 98%
+Patient's update every 30 seconds.
+1. Effects from existing Afflictions take effect.
+2. Humors  are updated based on the Patient's Temperature and Moisture.
+3. Afflictions are updated based on Humors.
+4. Temperature and Moisture are dampened by a constant modifier.
 
 ## Diagnosis
 The first thing a player should do when presented with a patient is diagnosis. The diagnostic process differs from the modern one though, because instead of identifying the illness, what's gauged instead is the balance of Humors, as well as their state. Any humor, at any time can be:
