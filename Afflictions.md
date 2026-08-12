@@ -1,12 +1,14 @@
 ## Flushed cheeks
 **Description:** Patient's face is red, as if they are constantly ashamed or flustered.
 
-**Effects:** None
+**Effects:**
+- Moisture+
 
 ## Nosebleeds
 **Description:** Occasionally, blood pours out of the patient's nose in varying volume.
 
-**Effects:** None
+**Effects:** 
+- Temperature+
 
 ## Pale Skin
 **Description:** Patient's skin is white and anemic, seen particularly on the face and hands.
@@ -16,27 +18,32 @@
 ## Poor Digestion
 **Description:** Patient complains about stomach aches and unpleasant rumbling after dining.
 
-**Effects:** None
+**Effects:**
+- Temperature-
 
 ## Sleepiness
 **Description:** Patient is visibly drowsy and sleepy, despite a sufficient resting.
 
-**Effects:** None
+**Effects:**
+- Temperature-
 
 ## Dry Cough
 **Description:** Patient has a sickly, dry cough.
 
-**Effects:** None
+**Effects:**
+- Life-
 
 ## Intense Thirst
 **Description:** Patient craves water and feels very dry, despite drinking a sufficient amount.
 
-**Effects:** None
+**Effects:**
+- Temperature+
 
 ## Dry Mouth
 **Description:** Patient complains of an unpleasantly dry mouth.
 
-**Effects:** None
+**Effects:**
+- Temperature+
 
 ## Low Motivation
 **Description:** Patient is idle and unmotivated to act.
@@ -46,61 +53,50 @@
 ## Reduced Appetite
 **Description:** Patient eats insufficiently, if anything at all.
 
-**Effects:** None
+**Effects:** 
+- Life-
 
 ## Brooding
 **Description:** Patient is visibly upset and ponders endlessly about various problems.
 
-**Effects:** None
+**Effects:**
+- Moisture-
 
 ## Recklessness
 **Description:** Patient acts recklessly and without forethought, causing danger to themselves and those around.
 
-*Effects:** None
+**Effects:** 
+- Life--
 
 ## Head Pressure
 **Description:** Patient reports strong pressure inside their head. Movement, bending over and turning causes noticeable pain.
 
 **Effects:**
-- -2 Health
-- +3 Temperature
-- +1 Moisture
+- Life-
 
 ## Restlessness
 **Description:** Patient is restless and reports difficulty sleeping, despite being tired.
 
 **Effects:**
-- -1 Health
-- +2 Temperature
-- +2 Moisture
-
-## Heavy Heartbeat
-**Description:** Patient's heartbeat is loud, strong and quick.
-
-**Effects:**
-- +3 Temperature
-- +3 Moisture
+- Moisture+
 
 ## Dizziness
 **Description:** Patient reports a sensation of their surroundings moving, particularly when moving their head.
 
 **Effects:**
-- -3 Health
-
-## Fatigue
-**Description:** Patient is weak and fatigued, despite plenty of rest.
-
-**Effects:** None
+- Temperature+
 
 ## Weak Pulse
 **Description:** Patient's pulse is faint, barely noticeable.
 
-**Effects:** None
+**Effects:** 
+- Life-
 
 ## Fainting
 **Description:** Patient keeps slipping into unconsciousness.
 
-**Effects:** None
+**Effects:**
+- Life--
 
 ## Cold Skin
 **Description:** Patient's skin is cold to the touch, as if dead.
@@ -110,12 +106,14 @@
 ## Shortness of Breath
 **Description:** Patient's breath is shallow and weak.
 
-**Effects:** None
+**Effects:**
+- Life-
 
 ## Difficulty Swallowing
 **Description:** Patient reports difficulty swallowing his meals and water.
 
-**Effects:** None
+**Effects:**
+- Life-
 
 ## Cracked Lips
 **Description:** Patient's lips are dry and cracked.
@@ -125,32 +123,38 @@
 ## Sluggishness
 **Description:** Patient's movements are slow, almost geriatric.
 
-**Effects:** None
+**Effects:**
+- Moisture-
 
 ## Vomiting
 **Description:** Patient suffers from bouts of vomiting.
 
-**Effects:** None
+**Effects:**
+- Life-
 
 ## Confusion
 **Description:** Patient's mind is foggy, and their thoughts are incoherent.
 
-**Effects:** None
+**Effects:**
+- Moisture-
 
 ## Coldness
 **Description:** Patient shivers and complains of being cold, even in normal temperature.
 
-**Effects:** None
+**Effects:**
+- Life--
 
 ## Mental Dullness
 **Description:** Patient shows difficulty focusing and voicing complex ideas.
 
-**Effects:** None
+**Effects:** 
+- Life-
 
 ## Resignation
 **Description:** Patient is resigned and reluctant to take action.
 
-**Effects:** None
+**Effects:**
+- Life-
 
 ## Indecisiveness
 **Description:** Patient shows great difficulty taking decisions.
@@ -160,25 +164,35 @@
 ## Irritability
 **Description:** Patient is irritable, loses their temper easily.
 
-**Effects:** None
+**Effects:**
+- Temperature+
 
 ## Insomnia
 **Description:** Patient complains of being unable to fall asleep.
 
-**Effects:** None
+**Effects:**
+- Life-
 
 ## Anger
 **Description:** The Patient is constantly angry about everything.
 
-**Effects:** None
+**Effects:**
+- Temperature+
 
 ## Impulsiveness
 **Description:** Patient acts impulsively, without forethought.
 
-**Effects:** None
+**Effects:**
+- Life-
 
 ## Excessive Laughter
 **Description:** Patient is laughing and giggling, seemingly without reason.
+
+**Effects:**
+- Life-
+
+## Delusions of Grandeour
+**Description:** Patient is convinced of absurdly high status and ability.
 
 **Effects:** None
 
@@ -187,22 +201,20 @@
 
 **Effects:** None
 
-## Sadness
-**Description:** Patient is often in bad mood.
-
-**Effects:** None
-
 ## Paranoia
 **Description:** Patient is particularly scared of insignificant possibilities.
 
-**Effects:** None
+**Effects:**
+- Temperature-
 
 ## Religious Obsession
 **Description:** Patient is extremely preoccupied with religious matters.
 
-**Effects:** None
+**Effects:**
+- Moisture-
 
 ## Fear of Death
 **Description:** Patient is very afraid about their own death.
 
-**Effects:** None
+**Effects:**
+- Temperature-
